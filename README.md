@@ -1,5 +1,9 @@
 # 🎬 Sora Prompt Queue
 
+> **Privacy notice** — This extension requests access to the site and handles sensitive session data. Review [the requested permissions](manifest.json) before deciding whether to enable it. Treat saved prompts as private. Never paste account tokens, request headers, real prompts or browser storage into a public report.
+
+[Report a problem](https://github.com/tyhallcsu/sora-prompt-queue/issues/new) with your extension version, browser version and a synthetic example. To stop the extension, disable it on `chrome://extensions`. Review stored data before removing it.
+
 <p align="center">
   <img src="https://img.shields.io/badge/Chrome-Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Extension">
   <img src="https://img.shields.io/badge/Manifest-V3-00C853?style=for-the-badge" alt="Manifest V3">
@@ -51,7 +55,7 @@ This extension lets you **queue up unlimited prompts** locally and automatically
 
 1. **Download** this repository (Code → Download ZIP) or clone it:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/sora-prompt-queue.git
+   git clone https://github.com/tyhallcsu/sora-prompt-queue.git
    ```
 
 2. **Open Chrome** and navigate to `chrome://extensions/`
@@ -255,6 +259,6 @@ This extension is **not affiliated with OpenAI**. It interacts with Sora in ways
 
 <p align="center">
   <a href="https://sora.chatgpt.com">Try Sora</a> •
-  <a href="https://github.com/YOUR_USERNAME/sora-prompt-queue/issues">Report Bug</a> •
-  <a href="https://github.com/YOUR_USERNAME/sora-prompt-queue/issues">Request Feature</a>
+  <a href="https://github.com/tyhallcsu/sora-prompt-queue/issues">Report Bug</a> •
+  <a href="https://github.com/tyhallcsu/sora-prompt-queue/issues">Request Feature</a>
 </p>
